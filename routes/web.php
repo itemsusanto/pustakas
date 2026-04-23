@@ -17,3 +17,7 @@ Route::get('/master', function() {
 Route::get('/detail', function() {
    return view ('detail');
 });
+
+Route::get('/test', function() {
+   return view ('detail');
+});
